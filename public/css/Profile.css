@@ -1,0 +1,23 @@
+/* @font-face {
+    font-family: myFirstFont;
+    src: url(fonts/IBM\ Plex\ Sans\ Bold.ttf);
+ } */
+    body {
+
+    background-image: url(/images/BackgroundPurple.jpg);
+    opacity: 50%;
+    opacity: 0.98 ;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    }
+    .form-group label {
+        font-weight: bold;
+    }
+    .card {
+
+        margin-top: 30px;
+    }
+    a{
+        size: 50%;
+    }
