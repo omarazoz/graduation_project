@@ -1,0 +1,40 @@
+@font-face {
+    font-family: myFirstFont;
+    src: url(fonts/IBM\ Plex\ Sans\ Bold.ttf);
+}
+
+
+body{
+    background-color: #202020;
+    font-family: myFirstFont;
+    border-collapse: collapse;
+    width: 100%;
+    color: aliceblue;
+    }
+    table{
+        opacity: .99;
+        background-color: #202046;
+        width:100%;
+    }
+    th ,td{
+
+        border: 1px solid #ddd;
+        padding: 16px;
+    }
+
+    tr:nth-child(even){
+        background-color: #202020;
+    }
+
+    tr:hover{
+        background-color: #ddd;
+        color: black;
+    }
+
+    th{
+        padding-top: 12px;
+        padding-bottom: 12px;
+        text-align: left;
+        background-color: #fe633d;
+        color: white;
+    }
